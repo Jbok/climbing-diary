@@ -1,46 +1,10 @@
 {
-    // 줄바꿈 할 length
-    "printWidth": 80,
-    // 들여쓰기 간격
-    "tabWidth": 2,
-    // 공백 대신 Tab 사용 여부
-    "useTabs": false,
-    // statement 끝에 세미콜론 사용 여부
-    "semi": true,
-    // 문자열 single Quote 옵션
-    "singleQuote": true,
-    // 객체 속성 Quote 옵션
-    "quoteProps": "as-needed"
-    // JSX single Quote 옵션
-    "jsxSingleQuote": false,
-    // 여러 줄의 쉼표로 구분된 구문에서 후행 콤마 사용 방식
-    "trailingComma": "all",
-    // 객체 brackets 사이에 공백 여부
-    "bracketSpacing": true,
-    // multi-line HTML (HTML, JSX, Vue, Angular)의 마지막 > 내릴지 여부
-    "bracketSameLine": false,
-    // 화살표 함수 괄호 사용 여부
-    "arrowParens": "always",
-    // 포맷팅할 파일의 시작과 끝 지정 
-    "rangeStart": 0,
-    "rangeEnd": Infinity,
-    // 사용할 parser 지정
-    "parser": "typescript",
-    // parser를 유추할 파일을 명시
-    "filepath": "",
-    // 파일 상단에 Pragma 특수한 주석이 포함된 파일만 포맷팅할지 여부
-    "requirePragma": false,
-    // markdown 텍스트의 줄 바꿈 방식
-    "proseWrap": "preserve",
-    // HTML, Vue, Angular, Handlebars 전역 공백 감도
-    "htmlWhitespaceSensitivity": "css",
-    // Vue 파일의 script와 style 구문 들여쓰기 여부
-    "vueIndentScriptAndStyle": false,
-    // EOL 방식 설정
-    "endOfLine": "auto",
-    // 인용 코드의 형식 지원 여부 제어
-    "embeddedLanguageFormatting": "auto",
-    // HTML, Vue, JSX에서 attribute or properties를 한줄에 하나씩 표기할지 여부
-    "singleAttributePerLine": false
-  }
-  출처: https://dev-102.tistory.com/entry/ESlint-Prettier-기본-설정하기 [내가 레퍼런스가 되자:티스토리]
+  "printWidth": 180,
+  "semi": false,
+  "singleQuote": true,
+  "singleAttributePerLine": true,
+  "bracketSameLine": true,
+  "endOfLine": "auto",
+  "trailingComma": "none",
+  "arrowParens": "avoid"
+}

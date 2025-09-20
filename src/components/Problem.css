@@ -1,0 +1,111 @@
+/* ===== CSS 변수 정의 ===== */
+:root {
+  --problem-primary-color: #4caf50;
+  --problem-warning-color: #f15a14;
+  --problem-info-color: #2196f3;
+  --problem-text-color: #333;
+  --problem-border-color: #666;
+  --problem-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --problem-border-radius: 5px;
+  --problem-modal-radius: 10px;
+
+  /* 412x915 모바일 최적화 */
+  --mobile-width: 412px;
+  --mobile-height: 915px;
+}
+
+/* ===== 문제 컨테이너 ===== */
+.problem-container {
+  position: relative;
+}
+
+/* ===== 메인 버튼 ===== */
+.problem {
+  width: 100%;
+  height: 100%;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+  border: 1px solid black;
+  background-color: white;
+  border-radius: 12px; /* 둥근 버튼 */
+
+  font-family: 'Jua', sans-serif; /* 귀여운 폰트 */
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 1px; /* 살짝 띄우기 */
+  text-shadow: 1px 1px 0px #fff; /* 하이라이트 효과 */
+}
+
+.problem:focus {
+  outline: 2px solid var(--problem-info-color);
+  outline-offset: 2px;
+}
+
+.problem:hover {
+  filter: drop-shadow(0 0 10px #646cffaa); /* 범위를 더 넓게 */
+  transform: scale(0.98);
+}
+
+.problem:active {
+  transform: scale(0.95);
+}
+
+@keyframes rotate-wiggle {
+  0% {
+    transform: translate(-50%, -50%) rotate(-20deg);
+  }
+  50% {
+    transform: translate(-50%, -50%) rotate(20deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(-20deg);
+  }
+}
+
+/* ===== 완료 스탬프 ===== */
+.clear_stamp_overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* 정확히 가운데 */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+
+  animation: rotate-wiggle 2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .clear_stamp_image {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* ===== 애니메이션 ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
