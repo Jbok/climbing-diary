@@ -11,7 +11,8 @@ function TotalScore({ totalProblemNum, completeProblemNum }: TotalScoreProps) {
       style={{
         fontSize: 20,
         fontFamily: 'Verdana, sans-serif',
-        fontWeight: 900
+        fontWeight: 900,
+        margin: 10
       }}>
       {completeProblemNum} / {totalProblemNum} ({completionRate} %)
     </p>
