@@ -70,14 +70,9 @@ function Table() {
     100 // 기존 로직 유지
   )
 
-  const handleProblemChange = useCallback(
-    (id: string, name: string, isDone: boolean) => {
-      setProblems(prev =>
-        prev.map(p => (p.id === id ? { id, name, isDone } : p))
-      )
-    },
-    []
-  )
+  const handleProblemChange = useCallback((id: string, name: string, isDone: boolean) => {
+    setProblems(prev => prev.map(p => (p.id === id ? { id, name, isDone } : p)))
+  }, [])
 
   if (isLoading) {
     return <div className="table-container">Loading...</div>
@@ -118,7 +113,6 @@ function Table() {
         completeProblemNum={completeProblemNum}
       />
       <div className="table-container">
-        <div className="sector-container">{'A - sector'}</div>
         <div
           className="problem-grid"
           style={{
