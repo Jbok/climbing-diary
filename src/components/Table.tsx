@@ -60,7 +60,7 @@ function Table() {
   const availableHeight = maxHeight - padding
 
   // 라벨 컬럼 너비
-  const labelWidth = 72
+  const labelWidth = 78
 
   // 그리드가 화면에 맞도록 셀 크기 조정
   // (라벨 1칸 + 문제 cols칸, 컬럼 사이 간격은 cols개)
@@ -79,7 +79,7 @@ function Table() {
   }
 
   // "Sector A/B/..." 라벨 생성
-  const sectorLabel = (r: number) => `${String.fromCharCode(65 + r)} - sector`
+  const sectorLabel = (r: number) => `${String.fromCharCode(65 + r)}-sector`
 
   // 라벨 + 문제 셀들을 순서대로 쌓기
   const gridCells: ReactElement[] = []
