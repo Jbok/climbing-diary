@@ -1,16 +1,12 @@
-import gravityClimbLogo from './assets/gravity_climbing_yeongtong_logo.png'
+import Table from './components/Table.tsx'
+import Logo from './components/Logo.tsx'
 import './App.css'
 
 function App() {
   return (
     <>
-      <div>
-        <img
-          src={gravityClimbLogo}
-          className="logo"
-          alt="gravity climb"
-        />
-      </div>
+      <Logo />
+      <Table />
     </>
   )
 }
